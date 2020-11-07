@@ -1,6 +1,6 @@
 Welcome to the instagram-images wiki!
 
-The following seed files have been configured:
+The following seed files are configured:
 
 ```sh
 instagram_channel.json, image.json,  instagram_comment.json
